@@ -1,0 +1,8 @@
+Pageobjects\LandingPage.class
+resources\ExtentReporter.class
+Pageobjects\CheckoutPage.class
+Pageobjects\CartPage.class
+Pageobjects\ConfirmationPage.class
+Pageobjects\ProductCatalog.class
+AbstractComponents\AbstractComponent.class
+Pageobjects\OrderPage.class

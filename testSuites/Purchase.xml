@@ -1,0 +1,21 @@
+<suite name="Suite" parallel="tests">
+
+    <groups>
+        <run>
+            <include name="Purchase"/>
+        </run>
+    </groups>
+
+    <test name="Submit Alone Test" thread-count="5">
+        <classes>
+            <class name="Test.SubmitAloneTest"/>
+        </classes>
+    </test>
+
+    <test name="Error Validations" thread-count="5">
+        <classes>
+            <class name="Test.ErrorValidation"/>
+        </classes>
+    </test>
+
+</suite>
